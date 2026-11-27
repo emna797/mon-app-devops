@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return {"message": "Nouvelle version de mon application DevOps"}
+    return {"message": "Application DevOps opérationnelle"}
 
 
 @app.route("/health")
