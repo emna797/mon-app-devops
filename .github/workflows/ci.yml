@@ -26,3 +26,8 @@ jobs:
 
       - name: Exécuter les tests
         run: python -m pytest -v
+      - name: Verifier Docker Compose
+        run: docker compose config -q
+
+      - name: Construire l'image Docker
+        run: docker compose build
