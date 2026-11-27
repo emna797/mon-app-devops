@@ -1,0 +1,7 @@
+services:
+  web:
+    image: ghcr.io/emna797/mon-app-devops:latest
+    container_name: application-web
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
